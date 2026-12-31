@@ -1,0 +1,14 @@
+.DS_Store
+.dart_tool/
+.flutter-plugins*
+.packages
+.pub-cache/
+pubspec_overrides.yaml
+build/
+*.dmg
+*.app/
+*.xcuserstate
+**/xcuserdata/
+**/Pods/
+**/Flutter/ephemeral/
+**/Flutter/GeneratedPluginRegistrant.swift
